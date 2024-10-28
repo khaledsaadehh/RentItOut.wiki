@@ -1,4 +1,4 @@
-﻿# RentItOut Project
+
 ![rent](https://github.com/user-attachments/assets/a4cf5aa0-5f4b-4fb0-ac49-c8269d96b5df)
 
 ## Prerequisites:
@@ -87,20 +87,6 @@ SHOW tables;
 
 Now, you can make all database operations as you want.
 
-
-
-## Wiki Pages
-- [Home](https://github.com/khaledsaadehh/RentItOut/wiki): Home page
-- [API Documentation](https://github.com/khaledsaadehh/RentItOut/wiki/API-Documentation): Explore the API endpoints and usage documentation.
-- [Installation](https://github.com/khaledsaadehh/RentItOut/wiki/Installation-Guide): Get started with setting up the RentItOut API on your local machine.
-- [Developer Guide](https://github.com/khaledsaadehh/RentItOut/wiki/Developer-Guide): Learn about the Repo and how to contribute to the RentItOut API project.
-- [Tools and Technologies Used](https://github.com/khaledsaadehh/RentItOut/wiki/Tools-and-Technologies): Explore the tools and technologies used in the development of the RentItOut API.
-
-
-# Authors
-
-- [Khaled Saadeh](https://github.com/khaledsaadehh)
-- [Osama Sholi](https://github.com/osamasholi)
 
 
 Copyright © 2024 RentItOut. All rights reserved.
