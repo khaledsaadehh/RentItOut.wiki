@@ -10,7 +10,7 @@
 
 # Authors
 - [Khaled Saadeh](https://github.com/khaledsaadehh)
-- [Osama Sholi](https://github.com/osama sholi)
+- [Osama Sholi](https://github.com/osamasholi)
 
 _Copyright © 2024 RentItOut. All rights reserved._
 
